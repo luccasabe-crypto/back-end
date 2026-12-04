@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato e Pedidos | RIPCORD® Streetwear</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo-link">
+                <img src="Imagem/logo.jpg" alt="Logotipo da marca RIPCORD Streetwear">
+            </a>
+            <nav aria-label="Menu principal">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="novidades.html">Lookbook</a></li>
+                    <li><a href="contato.html" class="ativo">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <h2 class="section-title">Reserva & Atendimento</h2>
+                        <p class="section-subtitle">Envie seu pedido personalizado ou dúvida diretamente para nossa equipe.</p>
+                    </div>
+                </div>
+
+                <div class="form-card">
+                    <form action="processa_contato.php" method="post" enctype="multipart/form-data">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo *</label>
+                            <input type="text" id="nome" name="nome" required minlength="3" placeholder="Ex: Denji Hayakawa">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required placeholder="seuemail@dominio.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefone">WhatsApp / Telefone * (Formato: (11) 99999-9999)</label>
+                            <input
+                                type="tel"
+                                id="telefone"
+                                name="telefone"
+                                required
+                                pattern="\(\d{2}\)\s\d{5}-\d{4}"
+                                title="Digite no formato (11) 99999-9999"
+                                placeholder="(11) 99999-9999">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="produto">Peça de Interesse *</label>
+                            <select id="produto" name="produto" required>
+                                <option value="">Selecione uma opção...</option>
+                                <option value="Tee Boxy Starter Core">Tee Boxy "Starter Core" (CSM)</option>
+                                <option value="Longsleeve Public Safety">Longsleeve "Public Safety" (CSM)</option>
+                                <option value="Cargo Baggy Division 04">Cargo Baggy "Division 04"</option>
+                                <option value="Colar Ripcord Pull">Colar Aço "Ripcord Pull" (CSM)</option>
+                                <option value="Atacado / Collab">Atacado ou Parceria</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Tamanho Desejado *</label>
+                            <div class="options-inline">
+                                <label><input type="radio" name="tamanho" value="P" required> P</label>
+                                <label><input type="radio" name="tamanho" value="M"> M</label>
+                                <label><input type="radio" name="tamanho" value="G"> G</label>
+                                <label><input type="radio" name="tamanho" value="GG"> GG</label>
+                                <label><input type="radio" name="tamanho" value="Unico"> Único (Acessório)</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Preferências Adicionais</label>
+                            <div class="options-inline">
+                                <label><input type="checkbox" name="extras[]" value="Embalagem Presente"> Embalagem para presente</label>
+                                <label><input type="checkbox" name="extras[]" value="Alertas Drop"> Receber alertas do próximo Drop</label>
+                                <label><input type="checkbox" name="extras[]" value="Adesivos CSM"> Incluir pack de adesivos RIPCORD</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="referencia">Anexar Comprovante ou Referência (opcional — JPG, PNG ou PDF)</label>
+                            <input type="file" id="referencia" name="referencia" accept=".jpg,.jpeg,.png,.pdf">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensagem">Observações do Pedido *</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" required minlength="10" placeholder="Informe medidas, CEP para frete ou dúvidas sobre a peça..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn">Enviar Solicitação</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                &copy; 2026 RIPCORD® Streetwear — <a href="tel:+5511999990000">(11) 99999-0000</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
