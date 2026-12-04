@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Acervo Sombrio</title>
+    
+    <!-- Fontes do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Conexão com o Arquivo CSS -->
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <header>
+        <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?q=80&w=300&auto=format&fit=crop" alt="Logotipo Anime Dark Romance">
+        <h1>Acervo Sombrio</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="produtos.html">Catálogo de Livros</a></li>
+            <li><a href="cadastro.html">Cadastro de Leitor</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="quem-somos.html">Quem Somos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Acesso à Área do Leitor</h2>
+        <p>Informe seus dados de acesso para entrar na sua biblioteca pessoal e acessar seus e-books.</p>
+
+        <form action="#" method="post">
+            <p>
+                <label for="login-email">E-mail ou Usuário:</label><br>
+                <input type="email" id="login-email" name="login_email" required>
+            </p>
+
+            <p>
+                <label for="login-senha">Senha:</label><br>
+                <input type="password" id="login-senha" name="login_senha" required>
+            </p>
+
+            <p>
+                <button type="submit">Entrar na Conta</button>
+            </p>
+        </form>
+
+        <section>
+            <p style="margin-top: 20px; text-align: center;">Ainda não tem uma conta? <a href="cadastro.html">Cadastre-se aqui</a> para ter acesso total ao acervo.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Acervo Sombrio - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

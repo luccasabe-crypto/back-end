@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Leitor - Acervo Sombrio</title>
+    
+    <!-- Fontes do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Conexão com o Arquivo CSS -->
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <header>
+        <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?q=80&w=300&auto=format&fit=crop" alt="Logotipo Anime Dark Romance">
+        <h1>Acervo Sombrio</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="produtos.html">Catálogo de Livros</a></li>
+            <li><a href="cadastro.html">Cadastro de Leitor</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="quem-somos.html">Quem Somos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Formulário de Cadastro de Leitor (+18)</h2>
+        <p>Preencha os dados abaixo para criar sua conta de acesso à biblioteca.</p>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+            
+            <p>
+                <label for="nome">Nome Completo:</label><br>
+                <input type="text" id="nome" name="nome" minlength="3" required>
+            </p>
+
+            <p>
+                <label for="email">E-mail:</label><br>
+                <input type="email" id="email" name="email" required>
+            </p>
+
+            <p>
+                <label for="telefone">Celular / WhatsApp:</label><br>
+                <input type="tel" id="telefone" name="telefone" pattern="\([0-9]{2}\) [0-9]{5}-[0-9]{4}" title="Digite o telefone no formato (XX) 9XXXX-XXXX" placeholder="(11) 99999-9999" required>
+            </p>
+
+            <fieldset>
+                <legend>Horário Preferido de Leitura (Seleção Única):</legend>
+                <input type="radio" id="turno-noite" name="turno" value="noite" checked>
+                <label for="turno-noite">Noturno</label><br>
+
+                <input type="radio" id="turno-madrugada" name="turno" value="madrugada">
+                <label for="turno-madrugada">Madrugada</label><br>
+
+                <input type="radio" id="turno-qualquer" name="turno" value="qualquer">
+                <label for="turno-qualquer">Qualquer horário</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Interesses Literários (Seleção Múltipla):</legend>
+                <input type="checkbox" id="cat-mafia" name="interesses[]" value="mafia">
+                <label for="cat-mafia">Dark Romance Máfia</label><br>
+
+                <input type="checkbox" id="cat-gotico" name="interesses[]" value="gotico">
+                <label for="cat-gotico">Gótico e Sobrenatural</label><br>
+
+                <input type="checkbox" id="cat-psicologico" name="interesses[]" value="psicologico">
+                <label for="cat-psicologico">Suspense Psicológico</label><br>
+
+                <input type="checkbox" id="aceite-termos" name="termos" required>
+                <label for="aceite-termos">Declaro ser maior de 18 anos e aceito os termos do site.</label>
+            </fieldset>
+
+            <p>
+                <label for="estado">Estado (UF):</label><br>
+                <select id="estado" name="estado" required>
+                    <option value="">-- Selecione seu Estado --</option>
+                    <option value="SP">São Paulo</option>
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="MG">Minas Gerais</option>
+                    <option value="RS">Rio Grande do Sul</option>
+                    <option value="PR">Paraná</option>
+                    <option value="OUTRO">Outro Estado</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="comprovante">Comprovante de Idade (Documento com foto):</label><br>
+                <input type="file" id="comprovante" name="comprovante" accept=".pdf,.png,.jpeg,.jpg" required>
+            </p>
+
+            <p>
+                <label for="mensagem">Mensagem / Observações de Leitura:</label><br>
+                <textarea id="mensagem" name="mensagem" rows="5" cols="40" placeholder="Conte-nos quais são seus tropos literários favoritos..."></textarea>
+            </p>
+
+            <p>
+                <button type="submit">Enviar Cadastro</button>
+                <button type="reset">Limpar Dados</button>
+            </p>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Acervo Sombrio - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
